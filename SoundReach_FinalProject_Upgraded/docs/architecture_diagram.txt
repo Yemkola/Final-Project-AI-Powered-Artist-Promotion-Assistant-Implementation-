@@ -1,0 +1,19 @@
+
+SoundReach AI – Architecture Diagram (ASCII)
+
+Instagram/TikTok → Data Loader → Sentiment/Engagement Extraction
+                                           ↓
+                                   Opportunity Scoring
+                                           ↓
+                                AI Reply Suggestion Engine
+                                           ↓
+        ┌────────────────────────────────────────────────────────────────┐
+        │                   Streamlit Dashboard (UI)                     │
+        │  - Live Monitor                                                │
+        │  - Opportunities                                               │
+        │  - AI Suggestions                                              │
+        │  - Approval Queue                                              │
+        │  - Analytics Dashboard                                         │
+        └────────────────────────────────────────────────────────────────┘
+                                           ↓
+                                Approved Reply Logging & KPIs

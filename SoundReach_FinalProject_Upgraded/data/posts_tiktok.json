@@ -1,0 +1,34 @@
+[
+  {
+    "platform": "tiktok",
+    "user": "beatdropper",
+    "text": "This track is fire, I keep looping it!",
+    "likes": 980,
+    "comments": 86,
+    "timestamp": "2025-12-05T01:41:57.912558"
+  },
+  {
+    "platform": "tiktok",
+    "user": "dancecrew",
+    "text": "We just made a choreography to this song, it's amazing.",
+    "likes": 640,
+    "comments": 43,
+    "timestamp": "2025-12-04T12:41:57.912577"
+  },
+  {
+    "platform": "tiktok",
+    "user": "listener234",
+    "text": "Not my type of music, but the visuals are nice.",
+    "likes": 75,
+    "comments": 5,
+    "timestamp": "2025-12-02T20:41:57.912612"
+  },
+  {
+    "platform": "tiktok",
+    "user": "musicblog",
+    "text": "This artist deserves more recognition, great vibe.",
+    "likes": 520,
+    "comments": 38,
+    "timestamp": "2025-12-04T20:41:57.912616"
+  }
+]
